@@ -1,0 +1,9 @@
+add_library(sensors_camera_calibration single/task.cpp double/task.cpp)
+target_link_libraries(sensors_camera_calibration PUBLIC
+        sensors_parameter opencv_calib opencv_objdetect opencv_imgcodecs opencv_imgproc)
+
+add_executable(sensors_calibrate_single single/main.cpp)
+target_link_libraries(sensors_calibrate_single PRIVATE sensors_camera_calibration)
+
+add_executable(sensors_calibrate_double double/main.cpp)
+target_link_libraries(sensors_calibrate_double PRIVATE sensors_camera_calibration)

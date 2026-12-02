@@ -1,0 +1,18 @@
+# 行列数均指棋盘格内角点；格子尺寸单位为米。请填入实际标定板参数。
+# 相对路径从运行程序时的工作目录解析。
+[CALIBRATION.CAMERA.SINGLE]
+ROWS = 0
+COLUMNS = 0
+SQUARE_WIDTH_M = 0.0
+SQUARE_HEIGHT_M = 0.0
+IMAGE_DIRECTORY = "calibration/camera/single_image"
+OUTPUT_FILE = "config/SingleCameraResult.toml"
+
+[CALIBRATION.CAMERA.DOUBLE]
+ROWS = 0
+COLUMNS = 0
+SQUARE_WIDTH_M = 0.0
+SQUARE_HEIGHT_M = 0.0
+LEFT_IMAGE_DIRECTORY = "calibration/camera/double_image/left"
+RIGHT_IMAGE_DIRECTORY = "calibration/camera/double_image/right"
+OUTPUT_FILE = "config/DoubleCameraResult.toml"
